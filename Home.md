@@ -1,7 +1,7 @@
 # Traffic Simulator
 ***
 ### Navigation
-UML Diagrams
+[UML Diagrams](https://github.com/Hayden345/traffic-simulator/wiki/UML-Diagrams)
 
 Changelog
 
