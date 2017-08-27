@@ -3,7 +3,7 @@
 ### Navigation
 [UML Diagrams](https://github.com/Hayden345/traffic-simulator/wiki/UML-Diagrams)
 
-Changelog
+[Changelog](https://github.com/Hayden345/traffic-simulator/wiki/Changelog)
 
 Dev Notes
 ***
